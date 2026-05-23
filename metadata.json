@@ -1,0 +1,6 @@
+{
+  "name": "CafeSpot",
+  "description": "A relaxing, elegant, and modern coffee shop discovery web app featuring nearby map, coffee menu showcase, AI recommendations, favorites, live status, workspace ratings, and relaxing ambient coffee sounds.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
